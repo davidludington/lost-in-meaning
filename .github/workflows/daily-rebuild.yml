@@ -3,7 +3,7 @@
 name: Daily rebuild
 on:
   schedule:
-    - cron: '0 4 * * *' # ~midnight New York; the +1 day buffer covers DST drift and late runs
+    # - cron: '0 4 * * *' # ~midnight New York; the +1 day buffer covers DST drift and late runs
   workflow_dispatch:
 jobs:
   rebuild:
